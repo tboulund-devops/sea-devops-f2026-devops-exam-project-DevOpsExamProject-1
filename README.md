@@ -1,38 +1,27 @@
-# [...]
+# Music WebApp
 
-> [!NOTE]
-> Provide a project title in the heading above. Just below this note write a short description of the application you plan to build.
-
-[...]
+A web application where users are able to upload their own songs and make playlists from their own uploads and also other users music.
 
 ## Tech-stack
 
-> [!NOTE]
-> Write a short description of your tech-stack here in terms of programming language(s) and database engine(s).
-
-[...]
+Backend: .NET 9.0
+Frontend: React 19
+Database: Neon, PostgreSQL
 
 ## Architecture
-
-> [!NOTE]
-> Write a short explanation of your planned architecture here.
-
-[...]
+The backend exposes REST endpoints for user, song, and playlist management.
+The sessions and authentication is handled via JWT tokens.
+The frontend consumes the API using React components.
 
 ## Feature plan
-
-> [!NOTE]
-> For each week below write a short description of the features you plan to build for your project this week.
-
-[...]
 
 ### Week 5
 *Kick-off week - no features to be planned here*
 
 ### Week 6
-**Feature 1:** [...]
+**Feature 1:** Basic UI
 
-**Feature 2:** [...]
+**Feature 2:** Login and Sign up
 
 ### Week 7
 *Winter vacation - nothing planned.*
